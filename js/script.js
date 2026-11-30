@@ -1,13 +1,7 @@
-/* ========================= typing animation ===========================*/
-var typed = new Typed(".typing", {
-    strings: ["","Web Designer", "Full Stack JavaScript Developer","Front-End Web Developer", "Visionary"],
-    typeSpeed: 100,
-    BackSpeed: 60,
-    loop:true
-})
-
-/* ========================= Smooth Scroll ===========================*/
-var scroll = new SmoothScroll('a[href*="#"]', {
-	speed: 2000,
-	speedAsDuration: true
-});
+(() => {
+const menu=document.getElementById('menu-toggle'),nav=document.getElementById('main-nav'),bar=document.getElementById('scroll-progress-bar'),year=document.getElementById('year');
+if(year)year.textContent=new Date().getFullYear();
+if(menu&&nav){menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));menu.setAttribute('aria-label',open?'Open navigation':'Close navigation');nav.classList.toggle('is-open',!open)});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')}))}
+const update=()=>{if(!bar)return;const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+'%'};addEventListener('scroll',update,{passive:true});update();
+const items=document.querySelectorAll('.reveal');if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');observer.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -35px 0px'});items.forEach(el=>observer.observe(el))}else items.forEach(el=>el.classList.add('is-visible'));
+})();
