@@ -1,53 +1,168 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f3ef"><meta name="description" content="Owen the Designer — selected digital work, interactive experiences and creative development.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f2ee">
+<meta name="description" content="Owen the Designer — creative developer and designer. Explore real websites, interactive projects and digital experiences.">
 <title>Owen the Designer — Selected Work</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-<div class="progress"><span id="progress"></span></div>
-<header class="header">
-<a class="logo" href="#top" aria-label="Owen the Designer home"><span class="logo-symbol"><i></i><i></i><i></i></span><span>OWEN<span class="logo-light">THE DESIGNER</span></span></a>
-<nav id="nav"><a href="#work">Work</a><a href="#process">Approach</a><a href="#about">About</a><a class="nav-contact" href="#contact">Let's talk <b>↗</b></a></nav>
-<button class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+<body data-theme="light" data-accent="purple">
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Owen the Designer home">
+    <svg class="brand-mark" viewBox="0 0 44 44" role="img" aria-label="OD logo">
+      <circle cx="22" cy="22" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M14 28V16h7.4c3.9 0 6.5 2.2 6.5 6s-2.6 6-6.5 6H14Z" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M29 13l-7 18" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-wordmark">OWEN<span>THE DESIGNER</span></span>
+  </a>
+
+  <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="header-actions">
+    <a class="github-link" href="https://github.com/owen-thedesigner" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    <button class="settings-toggle" id="settings-toggle" type="button" aria-label="Open appearance settings" aria-expanded="false" title="Appearance settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.4a3.6 3.6 0 1 0 0 7.2 3.6 3.6 0 0 0 0-7.2Z"/><path d="m19.4 13.5 1.1.9-1.8 3.1-1.4-.6a7.8 7.8 0 0 1-1.5.9l-.2 1.5h-3.6l-.3-1.5a7.8 7.8 0 0 1-1.5-.9l-1.4.6L7 14.4l1.1-.9a7.4 7.4 0 0 1 0-1.8L7 10.8l1.8-3.1 1.4.6a7.8 7.8 0 0 1 1.5-.9l.3-1.5h3.6l.2 1.5a7.8 7.8 0 0 1 1.5.9l1.4-.6 1.8 3.1-1.1.9a7.4 7.4 0 0 1 0 1.8Z"/></svg>
+    </button>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+  </div>
 </header>
+
+<aside class="appearance-panel" id="appearance-panel" aria-label="Appearance settings" aria-hidden="true">
+  <div class="panel-heading"><span>APPEARANCE</span><button id="close-settings" type="button" aria-label="Close appearance settings">×</button></div>
+  <div class="theme-row"><div><strong>Dark mode</strong><small>Switch the whole site theme</small></div><button class="theme-switch" id="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Toggle dark mode"><span></span></button></div>
+  <div class="panel-divider"></div>
+  <strong class="accent-title">Accent color</strong>
+  <div class="accent-options" role="group" aria-label="Choose accent color">
+    <button class="accent-choice purple" data-accent="purple" aria-label="Purple accent" aria-pressed="true"><span></span></button>
+    <button class="accent-choice blue" data-accent="blue" aria-label="Blue accent" aria-pressed="false"><span></span></button>
+    <button class="accent-choice coral" data-accent="coral" aria-label="Coral accent" aria-pressed="false"><span></span></button>
+    <button class="accent-choice green" data-accent="green" aria-label="Green accent" aria-pressed="false"><span></span></button>
+    <button class="accent-choice orange" data-accent="orange" aria-label="Orange accent" aria-pressed="false"><span></span></button>
+  </div>
+  <p class="panel-note">Your choices stay saved on this device.</p>
+</aside>
+
 <main id="top">
-<section class="hero">
-<div class="hero-top"><span><i class="live-dot"></i> INDEPENDENT DESIGNER & DEVELOPER</span><span>FLORIDA · AVAILABLE FOR IDEAS</span></div>
-<div class="hero-grid">
-<div class="hero-copy"><p class="intro">I'M OWEN. I MAKE THINGS FOR THE WEB.</p><h1>Ideas into<br><em>experiences.</em></h1><p class="hero-desc">I design and build digital experiences that feel considered, work beautifully, and make people want to explore.</p><div class="hero-ctas"><a class="btn-dark" href="#work">Explore selected work <span>↘</span></a><a class="under-link" href="#about">Get to know me <span>↗</span></a></div></div>
-<div class="hero-visual" aria-label="Abstract Owen the Designer logo artwork"><div class="visual-grid"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-monogram"><span>O</span><i></i></div><div class="floating-tag tag-a">THOUGHTFUL<br>BY DESIGN</div><div class="floating-tag tag-b">BUILT TO<br>BE USED ↗</div><div class="visual-caption">DESIGN / BUILD / REFINE <span>001—026</span></div></div>
-</div>
-<div class="hero-foot"><span>SCROLL TO SEE WHAT I'VE BEEN MAKING</span><span class="foot-line"></span><span>DESIGN × DEVELOPMENT</span></div>
-</section>
-<section class="work section" id="work">
-<div class="section-intro"><div><span class="eyebrow">01 — SELECTED WORK</span><h2>Made to be <em>experienced.</em></h2></div><p>Not just screens. Real projects with a purpose, a point of view, and details worth exploring.</p></div>
-<article class="feature-project">
-<div class="feature-heading"><div><span class="eyebrow">FEATURED PROJECT · 2026</span><h3>Full Court <span>82–0</span></h3></div><a class="round-arrow" href="https://owen-thedesigner.github.io/Full-Court/" target="_blank" rel="noreferrer" aria-label="Open Full Court">↗</a></div>
-<a class="feature-screen" href="https://owen-thedesigner.github.io/Full-Court/" target="_blank" rel="noreferrer" aria-label="Explore Full Court live website">
-<div class="browser-chrome"><div class="dots"><i></i><i></i><i></i></div><span>FULL COURT — BUILD YOUR DYNASTY</span><b>↗</b></div>
-<div class="screen-stage"><div class="screen-copy"><small>BUILD YOUR DYNASTY</small><strong>SPIN.<br><em>DRAFT.</em><br>DOMINATE.</strong><span>AN 82-GAME NBA CHALLENGE</span></div><div class="screen-ball"></div><div class="screen-side">PICK YOUR FIVE. MAKE YOUR RUN.</div><div class="screen-bottom"><span>FULL COURT</span><span>SCROLL TO EXPLORE ↘</span></div></div>
-<div class="screen-cta"><span>EXPLORE THE LIVE EXPERIENCE</span><b>↗</b></div></a>
-<div class="feature-details"><p>A basketball team-building experience where every pick matters. Build an all-time starting five, take on an 82-game season, and see if your lineup can go undefeated.</p><div class="feature-tags"><span>PRODUCT DESIGN</span><span>INTERACTIVE GAME</span><span>FRONTEND DEVELOPMENT</span></div><a href="https://owen-thedesigner.github.io/Full-Court/" target="_blank" rel="noreferrer">Visit Full Court <b>↗</b></a></div>
-<div class="film-panel"><div class="film-title"><span class="eyebrow">THE PROJECT FILM</span><span>01 / 01</span></div><div class="film-content"><div class="film-poster"><div class="film-poster-top"><span>OWEN THE DESIGNER</span><span>PROJECT STUDY Nº 01</span></div><div class="film-poster-title">FULL<br><em>COURT.</em></div><div class="film-poster-bottom"><span>AN INTERACTIVE NBA EXPERIENCE</span><span>82—0</span></div><div class="film-play">▶</div></div><div class="film-copy"><h4>A closer look at the build.</h4><p>The walkthrough is the one piece that needs a real screen recording of the finished game. This space is designed for that film, with the live project available to explore right now.</p><a href="https://owen-thedesigner.github.io/Full-Court/" target="_blank" rel="noreferrer">Explore the project instead <b>↗</b></a></div></div></div>
-</article>
-<div class="other-heading"><span class="eyebrow">02 — MORE PROJECTS</span><span>SMALLER BUILDS. BIG IDEAS.</span></div>
-<div class="project-grid">
-<article class="project"><a class="project-visual kcs" href="https://kcsbusinessparents.com/" target="_blank" rel="noreferrer"><div class="mini-window"><div class="mini-bar"><i></i><i></i><i></i><span>kcsbusinessparents.com</span></div><div class="kcs-content"><small>KCS BUSINESS PARENTS</small><b>Local connections.<br><em>Stronger community.</em></b><span>DISCOVER THE DIRECTORY　↗</span></div></div><span class="visual-index">02 / COMMUNITY</span></a><div class="project-info"><div><span class="eyebrow">WEB DESIGN · DEVELOPMENT</span><h3>KCS Business Parents</h3><p>A business directory built to connect a school community.</p></div><a href="https://kcsbusinessparents.com/" target="_blank" rel="noreferrer" aria-label="Open KCS Business Parents">↗</a></div></article>
-<article class="project"><a class="project-visual loop" href="https://owen-thedesigner.github.io/Loop-For-You/" target="_blank" rel="noreferrer"><div class="loop-phone"><div class="loop-top">loop <span>FOR YOU</span></div><div class="loop-video"><div class="loop-play">▶</div><span>YOUR NEXT FAVORITE</span></div><div class="loop-nav">⌂　⌕　＋　♡　◉</div></div><span class="visual-index">03 / INTERACTION</span></a><div class="project-info"><div><span class="eyebrow">PRODUCT CONCEPT · FRONTEND</span><h3>Loop — For You</h3><p>A short-form video feed concept with a mobile-first feel.</p></div><a href="https://owen-thedesigner.github.io/Loop-For-You/" target="_blank" rel="noreferrer" aria-label="Open Loop">↗</a></div></article>
-<article class="project"><a class="project-visual heat" href="https://owen-thedesigner.github.io/Fan-page/" target="_blank" rel="noreferrer"><div class="heat-card"><span>MIAMI</span><b>HEAT.</b><small>BUILT DIFFERENT.</small></div><span class="visual-index">04 / SPORTS</span></a><div class="project-info"><div><span class="eyebrow">FAN EXPERIENCE · WEB DESIGN</span><h3>Miami Heat Fan Page</h3><p>A fan-made home for the team, its history, and its culture.</p></div><a href="https://owen-thedesigner.github.io/Fan-page/" target="_blank" rel="noreferrer" aria-label="Open Miami Heat Fan Page">↗</a></div></article>
-<article class="project"><a class="project-visual dayout" href="https://owen-thedesigner.github.io/Day-Out/" target="_blank" rel="noreferrer"><div class="dayout-card"><small>THE DAY IS YOURS</small><b>Make a day<br><em>of it.</em></b><span>FIND YOUR NEXT PLAN　↗</span></div><span class="visual-index">05 / WEB APP</span></a><div class="project-info"><div><span class="eyebrow">WEB APP · CONCEPT</span><h3>DayOut</h3><p>A simple way to turn “what should we do?” into a plan.</p></div><a href="https://owen-thedesigner.github.io/Day-Out/" target="_blank" rel="noreferrer" aria-label="Open DayOut">↗</a></div></article>
-</div>
-<div class="all-work"><span>MORE IDEAS ARE ALWAYS IN PROGRESS.</span><a href="https://github.com/owen-thedesigner" target="_blank" rel="noreferrer">See everything on GitHub <b>↗</b></a></div>
-</section>
-<section class="approach section" id="process"><div class="approach-head"><span class="eyebrow">03 — THE APPROACH</span><h2>Good work is<br><em>never accidental.</em></h2></div><div class="approach-list"><div><span>01</span><h3>Start with the idea.</h3><p>Understand what the project should do, who it is for, and what would make it worth using.</p></div><div><span>02</span><h3>Make it feel right.</h3><p>Shape the layout, visuals, and interactions until everything has a reason to be there.</p></div><div><span>03</span><h3>Build the real thing.</h3><p>Turn the design into a working experience, test it, and keep refining the details.</p></div></div></section>
-<section class="about section" id="about"><div class="about-mark"><span class="logo-symbol"><i></i><i></i><i></i></span><span class="eyebrow">A LITTLE ABOUT ME</span></div><div class="about-main"><h2>Curious mind.<br><em>Hands-on maker.</em></h2><div><p>I'm Owen, a designer and developer who likes taking an idea and seeing how far it can go. I enjoy the mix of creativity and problem-solving that comes with building for the web.</p><p>Some projects are useful, some are just experiments, and some are both. The common thread is making things that feel considered and fun to use.</p><a href="https://github.com/owen-thedesigner" target="_blank" rel="noreferrer" class="under-link">More of what I'm building <span>↗</span></a></div></div><div class="about-bottom"><span>DESIGN</span><i>×</i><span>DEVELOPMENT</span><i>×</i><span>CURIOSITY</span></div></section>
-<section class="contact section" id="contact"><div class="contact-top"><span class="eyebrow">04 — GET IN TOUCH</span><span>HAVE SOMETHING IN MIND?</span></div><h2>Let's make<br><em>something good.</em></h2><div class="contact-bottom"><p>Have an idea, a project, or a question? Send me a message.</p><a href="mailto:owendaltilio@gmail.com">owendaltilio@gmail.com <b>↗</b></a></div><div class="contact-watermark">OD.</div></section>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="status-dot"></span> INDEPENDENT DESIGNER & DEVELOPER <span class="hero-location">FLORIDA · 2026</span></div>
+      <h1>Ideas made<br><em>interactive.</em></h1>
+      <div class="hero-lower">
+        <p>I’m Owen. I design and build websites, games, and digital experiences — with a focus on how they look, feel, and work.</p>
+        <a class="primary-link" href="#work">Explore my work <span>↘</span></a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="monogram-card">
+        <span class="monogram-caption">OWEN / DESIGNER</span>
+        <svg viewBox="0 0 220 220" aria-hidden="true">
+          <circle cx="110" cy="110" r="82" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="110" cy="110" r="68" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 7"/>
+          <path d="M68 145V75h37c24 0 39 13 39 35s-15 35-39 35H68Z" fill="none" stroke="currentColor" stroke-width="5"/>
+          <path d="M151 63 105 158" stroke="var(--accent)" stroke-width="7" stroke-linecap="round"/>
+        </svg>
+        <div class="monogram-footer"><span>DESIGN</span><b>×</b><span>DEVELOPMENT</span></div>
+      </div>
+      <div class="hero-index"><span>SELECTED WORK</span><b>01—06</b></div>
+    </div>
+  </section>
+
+  <section class="work-section" id="work">
+    <div class="section-heading">
+      <div><span class="section-kicker">01 / SELECTED PROJECTS</span><h2>Made to be <em>used.</em></h2></div>
+      <p>These are the actual websites. Scroll inside each preview to explore them, or open the full site in a new tab.</p>
+    </div>
+
+    <article class="featured-project project-block">
+      <div class="project-heading">
+        <div><span class="project-label">FEATURED · INTERACTIVE GAME</span><h3>Full Court <span>82–0</span></h3></div>
+        <a class="round-link" href="https://owen-thedesigner.github.io/Full-Court/" target="_blank" rel="noreferrer" aria-label="Open Full Court in new tab">↗</a>
+      </div>
+      <div class="live-browser">
+        <div class="browser-toolbar"><div class="browser-dots"><i></i><i></i><i></i></div><span>owen-thedesigner.github.io / Full-Court</span><a href="https://owen-thedesigner.github.io/Full-Court/" target="_blank" rel="noreferrer">OPEN FULL SITE ↗</a></div>
+        <iframe src="https://owen-thedesigner.github.io/Full-Court/" title="Live interactive preview of Full Court" loading="eager" scrolling="yes" allow="fullscreen"></iframe>
+      </div>
+      <div class="project-caption">
+        <p>Build an all-time NBA starting five, make your picks, and take on an 82-game season challenge. A basketball game built around putting together a dream roster.</p>
+        <div class="project-meta"><span>GAME DESIGN</span><span>HTML · CSS · JAVASCRIPT</span><span>LIVE PREVIEW</span></div>
+      </div>
+    </article>
+
+    <div class="project-grid">
+      <article class="project-block">
+        <div class="project-heading"><div><span class="project-label">WEB DESIGN · COMMUNITY</span><h3>KCS Business Parents</h3></div><a class="round-link" href="https://kcsbusinessparents.com/" target="_blank" rel="noreferrer" aria-label="Open KCS Business Parents">↗</a></div>
+        <div class="live-browser compact-browser">
+          <div class="browser-toolbar"><div class="browser-dots"><i></i><i></i><i></i></div><span>kcsbusinessparents.com</span><a href="https://kcsbusinessparents.com/" target="_blank" rel="noreferrer">OPEN ↗</a></div>
+          <iframe src="https://kcsbusinessparents.com/" title="Live interactive preview of KCS Business Parents" loading="lazy" scrolling="yes"></iframe>
+        </div>
+        <p class="project-description">A business directory connecting businesses within the KCS parent community.</p>
+      </article>
+
+      <article class="project-block">
+        <div class="project-heading"><div><span class="project-label">BUSINESS WEBSITE</span><h3>Mr. D’s Ice Cream</h3></div><a class="round-link" href="https://owen-thedesigner.github.io/mr.D-s-Ice-Cream/" target="_blank" rel="noreferrer" aria-label="Open Mr. D's Ice Cream">↗</a></div>
+        <div class="live-browser compact-browser">
+          <div class="browser-toolbar"><div class="browser-dots"><i></i><i></i><i></i></div><span>mr-ds-ice-cream</span><a href="https://owen-thedesigner.github.io/mr.D-s-Ice-Cream/" target="_blank" rel="noreferrer">OPEN ↗</a></div>
+          <iframe src="https://owen-thedesigner.github.io/mr.D-s-Ice-Cream/" title="Live interactive preview of Mr. D's Ice Cream" loading="lazy" scrolling="yes"></iframe>
+        </div>
+        <p class="project-description">A complete website for an ice cream business, with its own visual identity and customer-facing experience.</p>
+      </article>
+
+      <article class="project-block">
+        <div class="project-heading"><div><span class="project-label">SPORTS · FAN WEBSITE</span><h3>Miami Heat Fan Page</h3></div><a class="round-link" href="https://owen-thedesigner.github.io/Fan-page/" target="_blank" rel="noreferrer" aria-label="Open Miami Heat Fan Page">↗</a></div>
+        <div class="live-browser compact-browser">
+          <div class="browser-toolbar"><div class="browser-dots"><i></i><i></i><i></i></div><span>owen-thedesigner.github.io / Fan-page</span><a href="https://owen-thedesigner.github.io/Fan-page/" target="_blank" rel="noreferrer">OPEN ↗</a></div>
+          <iframe src="https://owen-thedesigner.github.io/Fan-page/" title="Live interactive preview of Miami Heat Fan Page" loading="lazy" scrolling="yes"></iframe>
+        </div>
+        <p class="project-description">A fan-made website covering the Miami Heat, its players, history, and culture.</p>
+      </article>
+
+      <article class="project-block">
+        <div class="project-heading"><div><span class="project-label">SPORTS · FAN WEBSITE</span><h3>Miami Dolphins Fan Page</h3></div><a class="round-link" href="https://owen-thedesigner.github.io/Dolphin-Fan-Page/" target="_blank" rel="noreferrer" aria-label="Open Miami Dolphins Fan Page">↗</a></div>
+        <div class="live-browser compact-browser">
+          <div class="browser-toolbar"><div class="browser-dots"><i></i><i></i><i></i></div><span>owen-thedesigner.github.io / Dolphin-Fan-Page</span><a href="https://owen-thedesigner.github.io/Dolphin-Fan-Page/" target="_blank" rel="noreferrer">OPEN ↗</a></div>
+          <iframe src="https://owen-thedesigner.github.io/Dolphin-Fan-Page/" title="Live interactive preview of Miami Dolphins Fan Page" loading="lazy" scrolling="yes"></iframe>
+        </div>
+        <p class="project-description">A fan page built around the Dolphins’ perfect 1972 season and team history.</p>
+      </article>
+
+      <article class="project-block">
+        <div class="project-heading"><div><span class="project-label">WEB APP · PLANNING</span><h3>DayOut</h3></div><a class="round-link" href="https://owen-thedesigner.github.io/Day-Out/" target="_blank" rel="noreferrer" aria-label="Open DayOut">↗</a></div>
+        <div class="live-browser compact-browser">
+          <div class="browser-toolbar"><div class="browser-dots"><i></i><i></i><i></i></div><span>owen-thedesigner.github.io / Day-Out</span><a href="https://owen-thedesigner.github.io/Day-Out/" target="_blank" rel="noreferrer">OPEN ↗</a></div>
+          <iframe src="https://owen-thedesigner.github.io/Day-Out/" title="Live interactive preview of DayOut" loading="lazy" scrolling="yes"></iframe>
+        </div>
+        <p class="project-description">A simple outing planner that turns a mood into ideas for the day.</p>
+      </article>
+    </div>
+
+    <div class="all-projects"><span>MORE EXPERIMENTS & BUILDS</span><a href="https://github.com/owen-thedesigner" target="_blank" rel="noreferrer">Explore all repositories <b>↗</b></a></div>
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="about-heading"><span class="section-kicker">02 / A LITTLE ABOUT ME</span><span class="about-mark">OD.</span></div>
+    <div class="about-grid"><h2>Curious by nature.<br><em>Always building.</em></h2><div><p>I’m Owen, a designer and developer who likes turning ideas into real things. I enjoy the mix of creativity and problem-solving that comes with building for the web.</p><p>From interactive games to business websites and fun experiments, I’m always looking for ways to make digital experiences more thoughtful, useful, and fun to explore.</p><a class="text-link" href="https://github.com/owen-thedesigner" target="_blank" rel="noreferrer">Find me on GitHub ↗</a></div></div>
+  </section>
+
+  <section class="contact-section" id="contact">
+    <div class="contact-top"><span class="section-kicker">03 / CONTACT</span><span>HAVE A PROJECT IN MIND?</span></div>
+    <div class="contact-main"><h2>Let's build<br><em>something good.</em></h2><a href="mailto:owendaltilio@gmail.com">owendaltilio@gmail.com <b>↗</b></a></div>
+  </section>
 </main>
-<footer class="footer"><a class="footer-logo" href="#top"><span class="logo-symbol"><i></i><i></i><i></i></span> OWEN THE DESIGNER</a><span>MADE WITH INTENTION · © <b id="year"></b></span><a href="#top">BACK TO TOP ↑</a></footer>
+
+<footer class="site-footer"><a class="footer-brand" href="#top"><svg class="brand-mark small-mark" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 28V16h7.4c3.9 0 6.5 2.2 6.5 6s-2.6 6-6.5 6H14Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M29 13l-7 18" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round"/></svg> OWEN THE DESIGNER</a><span>MADE WITH INTENTION · © <b id="year"></b></span><a href="#top">BACK TO TOP ↑</a></footer>
+
 <script src="js/script.js"></script>
-</body></html>
+</body>
+</html>
