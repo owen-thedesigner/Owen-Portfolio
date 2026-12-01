@@ -1,230 +1,146 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="images/letter-o-monogram-logo-design_474888-715.jpg" href="images/letter-o-monogram-logo-design_474888-715.jpg">
-    <title>Portfolio</title>
-    <!-- ===== CSS Files ===== -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/skins/color-1.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
-    <script src="https://kit.fontawesome.com/b87b38c891.js" crossorigin="anonymous"></script>
-
-     <!-- ===== Style Switcher ===== -->
-     <link rel="stylesheet" href="css/skins/color-1.css" class="alternate-style" title="color-1" disabled>
-     <link rel="stylesheet" href="css/skins/color-2.css" class="alternate-style" title="color-2" disabled>
-     <link rel="stylesheet" href="css/skins/color-3.css" class="alternate-style" title="color-3" disabled>
-     <link rel="stylesheet" href="css/skins/color-4.css" class="alternate-style" title="color-4" disabled>
-     <link rel="stylesheet" href="css/skins/color-5.css" class="alternate-style" title="color-5" disabled>
-     <link rel="stylesheet" href="css/style-switcher.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f5">
+  <meta name="description" content="More websites, apps, and games by Owen the Designer.">
+  <title>More Projects — Owen the Designer</title>
+  <link rel="icon" href="images/letter-o-monogram-logo-design_474888-715.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-    <!-- ===== Main Container Start ===== -->
-    <div class="main-container">
-        <!-- ===== Aside Start ===== -->
-        <div class="aside">
-            <div class="logo">
-                <a href="#"><span>D</span>eveloper</a>
-            </div>
-            <div class="nav-toggler">
-                <span></span>
-            </div>
-            <ul class="nav">
-                <li><a href="index.html" class="active"><i class="fa fa-home"></i>Home</a></li>
-                <li><a href="#about"><i class="fa fa-user"></i>About</a></li>
-                <li><a href="#portfolio"><i class="fa fa-briefcase"></i>Portfolio</a></li>
-                
-
-            </ul>
+<body data-theme="light" data-accent="blue">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Owen the Designer home">
+        <span class="brand-mark" aria-hidden="true">OD</span>
+        <span class="brand-name">OWEN<span>THE DESIGNER</span></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html#work">Selected work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="header-tools">
+        <div class="accent-picker" aria-label="Accent color">
+          <button type="button" class="accent-dot is-active" data-accent-choice="blue" aria-label="Blue accent" title="Blue"></button>
+          <button type="button" class="accent-dot" data-accent-choice="purple" aria-label="Purple accent" title="Purple"></button>
+          <button type="button" class="accent-dot" data-accent-choice="orange" aria-label="Orange accent" title="Orange"></button>
+          <button type="button" class="accent-dot" data-accent-choice="green" aria-label="Green accent" title="Green"></button>
         </div>
-        <!-- ===== Aside End ===== -->
-    <!-- ===== Main Content Start ===== -->
-    <div class="main-content">
-   
-             <!-- ===== Portfolio Section Start ===== -->
-             <section class="portfolio section" id="portfolio">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2> Portfolio </h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="portfolio-heading padd-15">
-                            <h2>My Lastest Projects :</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                    <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Dolphin-Fan-Page/" target="_blank"><img src="images/dolphinsfanpage.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                    <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Ball-Dropper/" target="_blank"><img src="images/balldropper.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                    <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Calculator/" target="_blank"><img src="images/portfolio/project3.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                    <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Fan-page/" target="_blank"><img src="images/heatfanpage.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                    <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/CoinCollector/" target="_blank"><img src="images/coincollector.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                    <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Weather-App/" target="_blank"><img src="images/portfolio/project6.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                     <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Reflexer/" target="_blank"><img src="images/Reflexer.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                     <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Fighting-1v1s/" target="_blank"><img src="images/Fighting.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                     <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Flappy-Bird/" target="_blank"><img src="images/Flappy Bird.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                      <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Pic-Generator/" target="_blank"><img src="images/portfolio/project4.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                      <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Music-Player/" target="_blank"><img src="images/Music-Player.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                                         <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Pong/" target="_blank"><img src="images/pong.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                        <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/Basketball-Game/" target="_blank"><img src="images/Basketball-Game.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                           <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="https://owen-thedesigner.github.io/SweetFreezeDreams/" target="_blank"><img src="images/Sweet Freeze Dreams.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                           <!-- ===== portfolio item Start ===== -->
-                    <div class="portfolio-item padd-15">
-                        <div class="portfolio-item-inner shadow-dark">
-                            <div class="portfolio-img">
-                                <a href="" target="_blank"><img src="images/donut.png" alt="work picture 1"></a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- ===== portfolio item end ===== -->
-                     
-                    </div>
-                </div>
-            </section>
-            <!-- ===== Portfolio Section End ===== -->
-            
-    <!-- ===== Main Content End ===== -->
-     <!-- ===== Style Switcher Start ===== -->
-     <div class="style-switcher">
-     <div class="style-switcher-toggler s-icon">
-        <i class="fas fa-cog fa-spin"></i>
-     </div>
-     <div class="day-night s-icon">
-        <i class="fas "></i>
-     </div>
-     <h4>Theme Colors</h4>
-     <div class="colors">
-        <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-        <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-        <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-        <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-        <span class="color-5" onclick="setActiveStyle('color-5')"></span>
-     </div>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.6 8.6 0 1 0 20.2 15.1Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+      </div>
     </div>
-    <!-- ===== Style Switcher End ===== -->
-    </div>
-    <!-- ===== Main Container End ===== -->
-<!-- ===== JS Files ===== -->
-<script src="https://cdn.jsdelivr.net/gh/cferdinandi/smooth-scroll/dist/smooth-scroll.polyfills.min.js"></script>
-<script src="https://smtpjs.com/v3/smtp.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js" referrerpolicy="no-referrer"></script>
-<script src="js/script.js"></script>
-<script src="js/style-switcher.js"></script>
+  </header>
 
+  <main class="page-shell more-page">
+    <div class="more-page-top">
+      <a class="text-link" href="index.html#work">← Back to selected work</a>
+      <p class="eyebrow"><span class="eyebrow-line"></span> THE PROJECT ARCHIVE</p>
+      <h1>More projects<span class="accent-period">.</span></h1>
+      <p class="more-intro">A few more websites, games, and experiments.</p>
+    </div>
+
+    <div class="archive-grid">
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/dolphinsfanpage.png" data-image="images/dolphinsfanpage.png" data-caption="Miami Dolphins Fan Page">
+          <img src="images/dolphinsfanpage.png" alt="Miami Dolphins fan page screenshot" loading="lazy">
+          <span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Miami Dolphins Fan Page</h2><span>WEBSITE</span></div><a href="https://owen-thedesigner.github.io/Dolphin-Fan-Page/" target="_blank" rel="noopener noreferrer" aria-label="Open Miami Dolphins Fan Page">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/balldropper.png" data-image="images/balldropper.png" data-caption="Ball Dropper">
+          <img src="images/balldropper.png" alt="Ball Dropper game screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Ball Dropper</h2><span>GAME</span></div><a href="https://owen-thedesigner.github.io/Ball-Dropper/" target="_blank" rel="noopener noreferrer" aria-label="Open Ball Dropper">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/portfolio/project3.png" data-image="images/portfolio/project3.png" data-caption="Calculator">
+          <img src="images/portfolio/project3.png" alt="Calculator project screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Calculator</h2><span>WEB APP</span></div><a href="https://owen-thedesigner.github.io/Calculator/" target="_blank" rel="noopener noreferrer" aria-label="Open Calculator">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/coincollector.png" data-image="images/coincollector.png" data-caption="Coin Collector">
+          <img src="images/coincollector.png" alt="Coin Collector game screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Coin Collector</h2><span>GAME</span></div><a href="https://owen-thedesigner.github.io/CoinCollector/" target="_blank" rel="noopener noreferrer" aria-label="Open Coin Collector">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/portfolio/project6.png" data-image="images/portfolio/project6.png" data-caption="Weather App">
+          <img src="images/portfolio/project6.png" alt="Weather app screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Weather App</h2><span>WEB APP</span></div><a href="https://owen-thedesigner.github.io/Weather-App/" target="_blank" rel="noopener noreferrer" aria-label="Open Weather App">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/Reflexer.png" data-image="images/Reflexer.png" data-caption="Reflexer">
+          <img src="images/Reflexer.png" alt="Reflexer project screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Reflexer</h2><span>PROJECT</span></div><a href="https://owen-thedesigner.github.io/Reflexer/" target="_blank" rel="noopener noreferrer" aria-label="Open Reflexer">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/Fighting.png" data-image="images/Fighting.png" data-caption="Fighting 1v1s">
+          <img src="images/Fighting.png" alt="Fighting 1v1s game screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Fighting 1v1s</h2><span>GAME</span></div><a href="https://owen-thedesigner.github.io/Fighting-1v1s/" target="_blank" rel="noopener noreferrer" aria-label="Open Fighting 1v1s">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/Flappy Bird.png" data-image="images/Flappy Bird.png" data-caption="Flappy Bird">
+          <img src="images/Flappy Bird.png" alt="Flappy Bird game screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Flappy Bird</h2><span>GAME</span></div><a href="https://owen-thedesigner.github.io/Flappy-Bird/" target="_blank" rel="noopener noreferrer" aria-label="Open Flappy Bird">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/portfolio/project4.png" data-image="images/portfolio/project4.png" data-caption="Picture Generator">
+          <img src="images/portfolio/project4.png" alt="Picture Generator screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Picture Generator</h2><span>WEB APP</span></div><a href="https://owen-thedesigner.github.io/Pic-Generator/" target="_blank" rel="noopener noreferrer" aria-label="Open Picture Generator">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/Music-Player.png" data-image="images/Music-Player.png" data-caption="Music Player">
+          <img src="images/Music-Player.png" alt="Music Player screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Music Player</h2><span>WEB APP</span></div><a href="https://owen-thedesigner.github.io/Music-Player/" target="_blank" rel="noopener noreferrer" aria-label="Open Music Player">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/pong.png" data-image="images/pong.png" data-caption="Pong">
+          <img src="images/pong.png" alt="Pong game screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Pong</h2><span>GAME</span></div><a href="https://owen-thedesigner.github.io/Pong/" target="_blank" rel="noopener noreferrer" aria-label="Open Pong">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/Basketball-Game.png" data-image="images/Basketball-Game.png" data-caption="Basketball Game">
+          <img src="images/Basketball-Game.png" alt="Basketball Game screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Basketball Game</h2><span>GAME</span></div><a href="https://owen-thedesigner.github.io/Basketball-Game/" target="_blank" rel="noopener noreferrer" aria-label="Open Basketball Game">↗</a></div>
+      </article>
+      <article class="archive-card">
+        <a class="archive-image image-trigger" href="images/Sweet Freeze Dreams.png" data-image="images/Sweet Freeze Dreams.png" data-caption="Sweet Freeze Dreams">
+          <img src="images/Sweet Freeze Dreams.png" alt="Sweet Freeze Dreams website screenshot" loading="lazy"><span class="image-open-hint">VIEW IMAGE ↗</span>
+        </a>
+        <div class="archive-info"><div><h2>Sweet Freeze Dreams</h2><span>WEBSITE</span></div><a href="https://owen-thedesigner.github.io/SweetFreezeDreams/" target="_blank" rel="noopener noreferrer" aria-label="Open Sweet Freeze Dreams">↗</a></div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer page-shell">
+    <a class="footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">OD</span><span>OWEN THE DESIGNER</span></a>
+    <span class="footer-credit">© <span id="year">2026</span> Owen D’Altilio</span>
+    <a class="back-top" href="#">BACK TO TOP ↑</a>
+  </footer>
+
+  <dialog class="image-dialog" id="image-dialog" aria-label="Project image preview">
+    <div class="dialog-header"><span id="dialog-caption">Project preview</span><button type="button" id="dialog-close" class="dialog-close" aria-label="Close image preview">×</button></div>
+    <img id="dialog-image" src="" alt="">
+  </dialog>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
