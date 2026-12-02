@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" role="img" aria-labelledby="title">
+  <title id="title">OD monogram</title>
+  <g fill="none" stroke="#111111" stroke-width="27" stroke-linecap="butt" stroke-linejoin="miter">
+    <circle cx="78" cy="90" r="56"/>
+    <path d="M119 34 H160 A56 56 0 0 1 160 146 H119"/>
+    <path d="M105 48 L158 101"/>
+  </g>
+</svg>
