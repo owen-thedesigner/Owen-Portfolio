@@ -306,3 +306,62 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
 .poker-card .project-image { aspect-ratio: 16 / 9; }
 .poker-card .project-card-info { margin-top: 0; }
 @media (max-width: 680px) { .poker-card { display: block; } .poker-card .project-image { aspect-ratio: 16 / 10; } .poker-card .project-card-info { margin-top: 19px; } }
+
+
+/* Selected-work layout refinement: compact spacing, balanced cards, live previews. */
+.hero {
+  min-height: 520px;
+  padding-top: clamp(72px, 8vw, 104px);
+  padding-bottom: 72px;
+}
+.work-section {
+  padding-top: 68px;
+  padding-bottom: 82px;
+}
+.section-heading { margin-bottom: 32px; }
+.featured-project {
+  grid-template-columns: minmax(0, 1.35fr) minmax(250px, .65fr);
+  gap: clamp(24px, 3.5vw, 48px);
+  padding-bottom: 42px;
+}
+.featured-live-preview { aspect-ratio: 16 / 10; }
+.featured-live-preview iframe {
+  width: 125%;
+  height: 125%;
+  transform: scale(.8);
+}
+.project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(22px, 3.2vw, 44px);
+  row-gap: 42px;
+  padding-top: 40px;
+}
+.project-card:nth-child(even) { padding-top: 0; }
+.project-image { aspect-ratio: 16 / 10; }
+.project-card-info { margin-top: 14px; }
+.project-card-desc { margin: 6px 0 10px; line-height: 1.55; }
+.about-section {
+  padding-top: 76px;
+  padding-bottom: 82px;
+  gap: 8%;
+}
+.contact-section {
+  padding-top: 72px;
+  padding-bottom: 78px;
+}
+@media (max-width: 900px) {
+  .hero { min-height: 490px; }
+  .featured-project { grid-template-columns: minmax(0, 1.2fr) minmax(230px, .8fr); }
+  .featured-live-preview iframe { width: 150%; height: 150%; transform: scale(.6667); }
+}
+@media (max-width: 680px) {
+  .hero { min-height: auto; padding-top: 78px; padding-bottom: 86px; }
+  .work-section { padding-top: 56px; padding-bottom: 68px; }
+  .section-heading { margin-bottom: 26px; }
+  .featured-project { grid-template-columns: 1fr; gap: 20px; padding-bottom: 34px; }
+  .featured-live-preview iframe { width: 200%; height: 200%; transform: scale(.5); }
+  .project-grid { grid-template-columns: 1fr; row-gap: 34px; padding-top: 32px; }
+  .project-image { aspect-ratio: 16 / 10; }
+  .about-section { padding-top: 62px; padding-bottom: 66px; }
+  .contact-section { padding-top: 58px; padding-bottom: 66px; }
+}
