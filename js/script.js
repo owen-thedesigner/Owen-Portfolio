@@ -112,4 +112,55 @@
   } else {
     revealItems.forEach((item) => item.classList.add("is-visible"));
   }
+
+  const videoInput = document.getElementById("video-file");
+  const creativeVideo = document.getElementById("creative-video");
+  const videoShell = document.getElementById("process-video-shell");
+  const videoPlayButton = document.getElementById("video-play-button");
+  const videoStatus = document.getElementById("video-file-status");
+  let activeVideoUrl = null;
+
+  const chooseVideo = () => videoInput?.click();
+  videoPlayButton?.addEventListener("click", () => {
+    if (creativeVideo?.dataset.ready === "true") {
+      if (creativeVideo.paused) {
+        creativeVideo.play().catch(() => {
+          if (videoStatus) videoStatus.textContent = "Use the video controls to start playback.";
+        });
+      } else {
+        creativeVideo.pause();
+      }
+      return;
+    }
+    chooseVideo();
+  });
+
+  videoInput?.addEventListener("change", () => {
+    const file = videoInput.files?.[0];
+    if (!file || !creativeVideo || !videoShell) return;
+    if (file.type && !file.type.startsWith("video/")) {
+      if (videoStatus) videoStatus.textContent = "Choose a video file to preview your montage.";
+      videoInput.value = "";
+      return;
+    }
+    if (activeVideoUrl) URL.revokeObjectURL(activeVideoUrl);
+    activeVideoUrl = URL.createObjectURL(file);
+    creativeVideo.src = activeVideoUrl;
+    creativeVideo.controls = true;
+    creativeVideo.dataset.ready = "true";
+    videoShell.classList.add("has-video");
+    if (videoStatus) videoStatus.textContent = "Loaded: " + file.name + " · This file stays on your device.";
+    creativeVideo.load();
+    creativeVideo.play().catch(() => {
+      if (videoStatus) videoStatus.textContent = "Your video is ready. Press play in the video controls to start.";
+    });
+  });
+
+  creativeVideo?.addEventListener("error", () => {
+    if (videoStatus) videoStatus.textContent = "This video could not be played. Choose another video file.";
+  });
+  window.addEventListener("pagehide", () => {
+    if (activeVideoUrl) URL.revokeObjectURL(activeVideoUrl);
+  });
+
 })();
