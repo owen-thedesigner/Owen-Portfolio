@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body data-theme="light" data-accent="blue">
+<body data-theme="light" data-accent="purple">
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#top" aria-label="Owen the Designer home">
@@ -26,14 +26,15 @@
 
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#work">Work</a>
+        <a href="#process">Process</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
 
       <div class="header-tools">
         <div class="accent-picker" aria-label="Accent color">
-          <button type="button" class="accent-dot is-active" data-accent-choice="blue" aria-label="Blue accent" title="Blue"></button>
-          <button type="button" class="accent-dot" data-accent-choice="purple" aria-label="Purple accent" title="Purple"></button>
+          <button type="button" class="accent-dot" data-accent-choice="blue" aria-label="Blue accent" title="Blue"></button>
+          <button type="button" class="accent-dot is-active" data-accent-choice="purple" aria-label="Purple accent" title="Purple"></button>
           <button type="button" class="accent-dot" data-accent-choice="orange" aria-label="Orange accent" title="Orange"></button>
           <button type="button" class="accent-dot" data-accent-choice="green" aria-label="Green accent" title="Green"></button>
         </div>
@@ -65,6 +66,38 @@
         <span class="hero-index mono-label">FLORIDA · USA</span>
       </div>
       <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+
+    <section class="process-section page-shell" id="process" aria-labelledby="process-title">
+      <div class="process-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> BEHIND THE SCREENS</p>
+          <h2 id="process-title">A little of the <span class="accent-period">process.</span></h2>
+        </div>
+        <p class="process-intro">A 15–20 second look at how an idea becomes a finished digital experience.</p>
+      </div>
+
+      <div class="process-layout">
+        <div class="process-video-shell" id="process-video-shell">
+          <video id="creative-video" class="creative-video" playsinline preload="metadata" poster="images/reel-poster.svg" aria-label="Owen's creative process montage"></video>
+          <div class="video-placeholder">
+            <button class="video-play-button" id="video-play-button" type="button" aria-label="Choose and play a video from your device">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"></path></svg>
+            </button>
+            <span class="video-placeholder-caption">15–20 SEC · CREATIVE PROCESS</span>
+          </div>
+        </div>
+
+        <div class="process-note">
+          <span class="mono-label">THE MAKING OF A PROJECT</span>
+          <h3>From first idea to final detail.</h3>
+          <p>A quick mix of sketches, code, small decisions, and finished screens. The video space is ready for your own montage.</p>
+          <label class="video-file-button" for="video-file">Choose a video <span aria-hidden="true">↗</span></label>
+          <input class="visually-hidden" id="video-file" type="file" accept="video/*">
+          <p class="video-file-status" id="video-file-status" role="status" aria-live="polite">Choose a video file from your device to preview it here. It is not uploaded.</p>
+        </div>
+      </div>
     </section>
 
     <section class="work-section page-shell" id="work">
@@ -120,27 +153,29 @@
           <p class="project-card-desc">A complete website for an ice cream business.</p>
           <span class="project-category">BUSINESS WEBSITE</span>
         </article>
-                <article class="project-card reveal">
-          <div class="project-image text-project poker-tile poker-static-preview" role="img" aria-label="Visual design preview for the Poker project">
-            <span class="tile-kicker">TABLE DESIGN CONCEPT</span>
-            <div class="poker-table-art" aria-hidden="true"><span class="poker-card-art red-card">A<small>♥</small></span><span class="poker-card-art">K<small>♠</small></span><span class="poker-card-art red-card">Q<small>♦</small></span><span class="poker-chip-art">T</span></div>
-            <strong>TABLE<span>POKER ROOM</span></strong>
+                
+        <article class="project-card reveal">
+          <div class="project-image live-preview-frame" aria-label="Live Coin Collector game preview">
+            <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">owen-thedesigner.github.io/CoinCollector</span><a class="preview-open" href="https://owen-thedesigner.github.io/CoinCollector/" target="_blank" rel="noopener noreferrer" aria-label="Open Coin Collector in a new tab">↗</a></div>
+            <iframe src="https://owen-thedesigner.github.io/CoinCollector/" title="Coin Collector live game preview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe>
+            <span class="live-preview-caption">LIVE GAME · INTERACT TO PLAY</span>
           </div>
           <div class="project-card-info">
-            <div><span class="project-number">04</span><h3>Poker</h3></div>
+            <div><span class="project-number">04</span><h3>Coin Collector</h3></div>
+            <a class="project-arrow" href="https://owen-thedesigner.github.io/CoinCollector/" target="_blank" rel="noopener noreferrer" aria-label="Open Coin Collector">↗</a>
           </div>
-          <p class="project-card-desc">A Texas Hold’em interface concept with a custom table layout and AI-opponent design.</p>
-          <span class="project-category">GAME UI · JAVASCRIPT</span>
+          <p class="project-card-desc">An original browser game built around movement, timing, and collecting coins.</p>
+          <span class="project-category">GAME · JAVASCRIPT</span>
         </article>
         <article class="project-card reveal">
-          <div class="project-image live-preview-frame" aria-label="Live Violet Alias website preview">
-            <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">owen-thedesigner.github.io/violet-Atlas</span><a class="preview-open" href="https://owen-thedesigner.github.io/violet-Atlas/" target="_blank" rel="noopener noreferrer" aria-label="Open Violet Alias in a new tab">↗</a></div>
-            <iframe src="https://owen-thedesigner.github.io/violet-Atlas/" title="Violet Alias live game collection preview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe>
+          <div class="project-image live-preview-frame" aria-label="Live Violet Atlas website preview">
+            <div class="browser-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span class="browser-address">owen-thedesigner.github.io/violet-Atlas</span><a class="preview-open" href="https://owen-thedesigner.github.io/violet-Atlas/" target="_blank" rel="noopener noreferrer" aria-label="Open Violet Atlas in a new tab">↗</a></div>
+            <iframe src="https://owen-thedesigner.github.io/violet-Atlas/" title="Violet Atlas live game collection preview" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen"></iframe>
             <span class="live-preview-caption">LIVE SITE · INTERACT TO EXPLORE</span>
           </div>
           <div class="project-card-info">
-            <div><span class="project-number">05</span><h3>Violet Alias</h3></div>
-            <a class="project-arrow" href="https://owen-thedesigner.github.io/violet-Atlas/" target="_blank" rel="noopener noreferrer" aria-label="Open Violet Alias">↗</a>
+            <div><span class="project-number">05</span><h3>Violet Atlas</h3></div>
+            <a class="project-arrow" href="https://owen-thedesigner.github.io/violet-Atlas/" target="_blank" rel="noopener noreferrer" aria-label="Open Violet Atlas">↗</a>
           </div>
           <p class="project-card-desc">A collection of quick games, including 2048, Snake, Connect Four, and Memory.</p>
           <span class="project-category">GAME COLLECTION</span>
