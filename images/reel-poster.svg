@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#17151e"/>
+  <rect x="68" y="68" width="1464" height="764" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+  <rect x="68" y="68" width="12" height="764" fill="#8b74d7"/>
+  <text x="120" y="142" fill="#d6d0e6" font-family="Arial, sans-serif" font-size="22" letter-spacing="8">OWEN / THE DESIGNER</text>
+  <text x="1480" y="142" text-anchor="end" fill="#a9a3b4" font-family="monospace" font-size="16" letter-spacing="4">PROCESS FILM · 001</text>
+  <text x="120" y="430" fill="#f7f5fb" font-family="Arial, sans-serif" font-size="188" font-weight="700" letter-spacing="-10">IN THE</text>
+  <text x="120" y="630" fill="#8b74d7" font-family="Arial, sans-serif" font-size="188" font-weight="700" letter-spacing="-10">MAKING.</text>
+  <path d="M120 700H1480" stroke="#ffffff" stroke-opacity=".24"/>
+  <text x="120" y="760" fill="#c8c2d3" font-family="monospace" font-size="18" letter-spacing="5">IDEAS  ·  CODE  ·  DETAILS  ·  FINISHED WORK</text>
+  <text x="1480" y="760" text-anchor="end" fill="#c8c2d3" font-family="monospace" font-size="18" letter-spacing="4">15—20 SEC</text>
+</svg>
