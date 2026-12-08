@@ -20,7 +20,7 @@
     catch { /* Storage can be unavailable in private browsing. */ }
   };
 
-  const savedTheme = readSetting("owen-portfolio-theme");
+  const savedTheme = readSetting("owen-portfolio-theme-v2");
   const savedAccent = readSetting("owen-portfolio-accent");
   if (savedTheme === "dark" || savedTheme === "light") body.dataset.theme = savedTheme;
   if (["blue", "purple", "orange", "green"].includes(savedAccent)) body.dataset.accent = savedAccent;
@@ -35,7 +35,7 @@
 
   themeButton?.addEventListener("click", () => {
     body.dataset.theme = body.dataset.theme === "dark" ? "light" : "dark";
-    saveSetting("owen-portfolio-theme", body.dataset.theme);
+    saveSetting("owen-portfolio-theme-v2", body.dataset.theme);
     updateThemeLabel();
   });
 
