@@ -47,7 +47,11 @@
   </header>
 
   <main id="top">
-    <section class="hero page-shell">
+    <section class="hero" aria-label="Introduction">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="images/hero-video-poster.svg" aria-hidden="true">
+        <source src="videos/home-background.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-line"></span> WEB DESIGN & FRONT-END DEVELOPMENT</p>
         <h1>Designing<br>for the <span>web.</span></h1>
@@ -71,37 +75,6 @@
       <a class="scroll-cue" href="#work" aria-label="Scroll to selected work"><span></span> SCROLL TO EXPLORE</a>
     </section>
 
-
-    <section class="process-section page-shell" id="process" aria-labelledby="process-title">
-      <div class="process-heading">
-        <div>
-          <p class="eyebrow"><span class="eyebrow-line"></span> BEHIND THE SCREENS</p>
-          <h2 id="process-title">A little of the <span class="accent-period">process.</span></h2>
-        </div>
-        <p class="process-intro">A 15–20 second look at how an idea becomes a finished digital experience.</p>
-      </div>
-
-      <div class="process-layout">
-        <div class="process-video-shell" id="process-video-shell">
-          <video id="creative-video" class="creative-video" playsinline preload="metadata" poster="images/reel-poster.svg" aria-label="Owen's creative process montage"></video>
-          <div class="video-placeholder">
-            <button class="video-play-button" id="video-play-button" type="button" aria-label="Choose and play a video from your device">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"></path></svg>
-            </button>
-            <span class="video-placeholder-caption">15–20 SEC · CREATIVE PROCESS</span>
-          </div>
-        </div>
-
-        <div class="process-note">
-          <span class="mono-label">THE MAKING OF A PROJECT</span>
-          <h3>From first idea to final detail.</h3>
-          <p>A quick mix of sketches, code, small decisions, and finished screens. The video space is ready for your own montage.</p>
-          <label class="video-file-button" for="video-file">Choose a video <span aria-hidden="true">↗</span></label>
-          <input class="visually-hidden" id="video-file" type="file" accept="video/*">
-          <p class="video-file-status" id="video-file-status" role="status" aria-live="polite">Choose a video file from your device to preview it here. It is not uploaded.</p>
-        </div>
-      </div>
-    </section>
 
     <section class="work-section page-shell" id="work">
       <div class="section-heading">
