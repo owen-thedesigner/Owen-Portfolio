@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#15151d"/><stop offset=".55" stop-color="#10131b"/><stop offset="1" stop-color="#080a10"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#262b43"/><stop offset=".48" stop-color="#171d31"/><stop offset="1" stop-color="#30203f"/></linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24242c"/><stop offset="1" stop-color="#090a0f"/></linearGradient>
+    <radialGradient id="blue-reflection"><stop offset="0" stop-color="#5268a5" stop-opacity=".32"/><stop offset="1" stop-color="#5268a5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet-reflection"><stop offset="0" stop-color="#8055a9" stop-opacity=".28"/><stop offset="1" stop-color="#8055a9" stop-opacity="0"/></radialGradient>
+    <filter id="soften" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="42"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .11"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#room)"/>
+  <ellipse cx="1390" cy="440" rx="620" ry="360" fill="url(#blue-reflection)" filter="url(#soften)"/>
+  <ellipse cx="1660" cy="690" rx="520" ry="330" fill="url(#violet-reflection)" filter="url(#soften)"/>
+  <path d="M0 785 L1920 710 L1920 1080 L0 1080Z" fill="url(#desk)"/>
+  <path d="M0 790 L1920 715" stroke="#55576a" stroke-opacity=".22" stroke-width="3"/>
+  <g transform="translate(985 125) skewX(-5)">
+    <rect x="0" y="0" width="790" height="500" rx="20" fill="#07080d" stroke="#596078" stroke-opacity=".32" stroke-width="4"/>
+    <rect x="21" y="21" width="748" height="458" rx="9" fill="url(#screen)"/>
+    <path d="M55 105 H390 M55 135 H285 M55 165 H460 M55 195 H345" stroke="#9aa8d6" stroke-opacity=".22" stroke-width="5"/>
+    <path d="M55 272 H640 M55 302 H520 M55 332 H600 M55 362 H425" stroke="#c2a5d8" stroke-opacity=".16" stroke-width="5"/>
+    <rect x="530" y="75" width="170" height="300" rx="5" fill="#7a68a9" opacity=".09"/>
+    <path d="M395 500 L435 580 H-65 L-25 500Z" fill="#171923" stroke="#535668" stroke-opacity=".3" stroke-width="3"/>
+  </g>
+  <g transform="translate(620 830) skewX(-18)" opacity=".78">
+    <path d="M0 0 H520 L585 110 H-55Z" fill="#14161e" stroke="#55596b" stroke-opacity=".38" stroke-width="3"/>
+    <path d="M30 24 H472 M18 46 H487 M6 68 H500" stroke="#858aa2" stroke-opacity=".18" stroke-width="4"/>
+    <path d="M68 18 V92 M112 18 V92 M156 18 V92 M200 18 V92 M244 18 V92 M288 18 V92 M332 18 V92 M376 18 V92 M420 18 V92" stroke="#858aa2" stroke-opacity=".12" stroke-width="3"/>
+  </g>
+  <path d="M0 0 H1920 V1080 H0Z" fill="#090b12" opacity=".16"/>
+  <rect width="1920" height="1080" filter="url(#grain)" opacity=".42"/>
+</svg>
