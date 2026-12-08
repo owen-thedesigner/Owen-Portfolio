@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12141d"/>
+      <stop offset=".52" stop-color="#151827"/>
+      <stop offset="1" stop-color="#090a10"/>
+    </linearGradient>
+    <radialGradient id="blue"><stop offset="0" stop-color="#627bb8" stop-opacity=".3"/><stop offset="1" stop-color="#627bb8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet"><stop offset="0" stop-color="#8860aa" stop-opacity=".25"/><stop offset="1" stop-color="#8860aa" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="75"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .09"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#base)"/>
+  <ellipse cx="1370" cy="400" rx="680" ry="390" fill="url(#blue)" filter="url(#blur)"/>
+  <ellipse cx="1700" cy="790" rx="560" ry="330" fill="url(#violet)" filter="url(#blur)"/>
+  <path d="M0 850 Q500 780 1000 840 T1920 790 V1080 H0Z" fill="#07080d" opacity=".42"/>
+  <rect width="1920" height="1080" filter="url(#grain)" opacity=".3"/>
+</svg>
