@@ -78,15 +78,24 @@
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
 
-  // Keep live project previews on tablets/desktops, but avoid heavy embeds on phones.
+  // Use lightweight real screenshots on phones; keep interactive embeds on larger screens.
   const projectFrames = document.querySelectorAll(".live-preview-frame iframe[data-src]");
+  const mobileProjectImages = document.querySelectorAll(".mobile-project-image[data-mobile-src]");
   const projectPreviewBreakpoint = window.matchMedia("(min-width: 681px)");
   const updateProjectPreviews = () => {
+    const useLiveEmbeds = projectPreviewBreakpoint.matches;
     projectFrames.forEach((frame) => {
-      if (projectPreviewBreakpoint.matches && !frame.hasAttribute("src")) {
+      if (useLiveEmbeds && !frame.hasAttribute("src")) {
         frame.src = frame.dataset.src;
-      } else if (!projectPreviewBreakpoint.matches && frame.hasAttribute("src")) {
+      } else if (!useLiveEmbeds && frame.hasAttribute("src")) {
         frame.removeAttribute("src");
+      }
+    });
+    mobileProjectImages.forEach((img) => {
+      if (!useLiveEmbeds && !img.hasAttribute("src")) {
+        img.src = img.dataset.mobileSrc;
+      } else if (useLiveEmbeds && img.hasAttribute("src")) {
+        img.removeAttribute("src");
       }
     });
   };

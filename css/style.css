@@ -564,154 +564,152 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
 
 
 /* Mobile-only presentation. Tablet and desktop layouts remain unchanged. */
+.mobile-project-image { display: none; }
+
 @media (max-width: 680px) {
   .site-header {
-    height: 64px;
-    margin-bottom: -64px;
+    height: 54px;
+    margin-bottom: -54px;
+    background: transparent;
+    border-bottom-color: rgba(255,255,255,.12);
   }
-  .header-inner { gap: 12px; }
-  .brand { gap: 9px; }
-  .brand-mark { width: 42px; height: 42px; flex-basis: 42px; }
-  .brand-name { font-size: 9px; }
-  .brand-name span { font-size: 7px; }
-  .header-tools { margin: 0 0 0 auto; gap: 8px; }
+  .site-header.is-scrolled { background: rgba(17,18,23,.96); }
+  .header-inner { gap: 10px; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 36px; height: 36px; flex-basis: 36px; }
+  .brand-name { font-size: 8px; }
+  .brand-name span { font-size: 6px; }
+  .header-tools { margin: 0 0 0 auto; gap: 7px; }
   .accent-picker { display: none; }
-  .theme-toggle { width: 28px; height: 28px; }
-  .menu-toggle { margin-left: 0; width: 28px; }
-  .main-nav { top: 63px; }
+  .theme-toggle { width: 25px; height: 25px; }
+  .theme-toggle svg { width: 16px; height: 16px; }
+  .menu-toggle { margin-left: 0; width: 25px; height: 25px; }
+  .main-nav { top: 53px; }
 
-  /* Keep the complete 16:9 brand video visible instead of cropping it as a background. */
+  /* The source video stays completely in frame; copy sits over its darkened image. */
   .hero {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
+    display: block;
     width: 100%;
-    min-height: 0;
+    height: clamp(260px, 73vw, 315px);
+    min-height: 260px;
     margin: 0;
-    padding: 64px 0 34px;
+    padding: 0;
+    overflow: hidden;
     background: #111218;
   }
   .hero-video {
-    position: relative;
-    inset: auto;
-    z-index: 0;
+    position: absolute;
+    inset: 0;
+    z-index: -2;
     display: block;
     width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
+    height: 100%;
     object-fit: contain;
     object-position: center;
     background: #111218;
   }
-  .hero-overlay { display: none; }
+  .hero-overlay {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(8,9,14,.84) 0%, rgba(8,9,14,.63) 58%, rgba(8,9,14,.22) 100%),
+                linear-gradient(0deg, rgba(8,9,14,.62) 0%, rgba(8,9,14,.12) 75%);
+  }
   .hero-copy {
-    position: relative;
+    position: absolute;
+    top: 61px;
+    left: 0;
     z-index: 2;
-    max-width: 100%;
-    padding: 16px var(--gutter) 0;
+    width: 100%;
+    max-width: 480px;
+    padding: 7px var(--gutter) 15px;
   }
+  .hero .eyebrow { gap: 8px; font-size: 7px; letter-spacing: .07em; }
+  .hero .eyebrow-line { width: 19px; }
   .hero h1 {
-    margin: 15px 0 12px;
-    font-size: clamp(48px, 12.2vw, 58px);
-    line-height: .96;
+    margin: 8px 0 7px;
+    font-size: clamp(33px, 10vw, 40px);
+    line-height: .94;
+    letter-spacing: -.075em;
   }
-  .hero .eyebrow { font-size: 8px; gap: 8px; }
-  .hero .eyebrow-line { width: 20px; }
-  .hero-intro { max-width: 340px; font-size: 14px; line-height: 1.6; }
-  .hero-actions { gap: 17px; margin-top: 19px; }
-  .hero-actions .button { min-height: 43px; padding: 0 14px; gap: 13px; font-size: 10px; }
-  .hero-actions .text-link { font-size: 10px; }
+  .hero-intro {
+    max-width: 275px;
+    margin: 0;
+    color: rgba(255,255,255,.82);
+    font-size: clamp(10px, 3.2vw, 12px);
+    line-height: 1.38;
+  }
+  .hero-actions { gap: 16px; margin-top: 12px; }
+  .hero-actions .button { min-height: 36px; padding: 0 12px; gap: 10px; font-size: 9px; }
+  .hero-actions .button span { font-size: 14px; }
+  .hero-actions .text-link { gap: 7px; padding-bottom: 3px; font-size: 9px; }
+  .hero-actions .text-link span { font-size: 13px; }
   .hero-aside,
   .scroll-cue { display: none; }
 
-  /* A quieter, single-column work section with only two featured projects. */
   .work-section.page-shell {
     width: 100%;
     margin: 0;
-    padding: 42px var(--gutter) 54px;
+    padding: 38px var(--gutter) 54px;
   }
-  .section-heading { align-items: flex-end; gap: 12px; margin-bottom: 22px; }
+  .section-heading { align-items: flex-end; gap: 10px; margin-bottom: 22px; }
   .section-heading h2 { font-size: 35px; }
   .all-work-link { margin: 0 0 4px; font-size: 9px; white-space: nowrap; }
   .featured-project {
     grid-template-columns: 1fr;
-    gap: 14px;
-    padding-bottom: 27px;
+    gap: 13px;
+    padding-bottom: 26px;
   }
   .featured-live-preview {
-    aspect-ratio: 16 / 9;
-    border: 1px solid rgba(255,255,255,.08);
-    background: radial-gradient(circle at 78% 34%, rgba(130,100,216,.28), transparent 37%), linear-gradient(135deg, #191b23, #262333 70%, #16171d);
+    aspect-ratio: 1.91 / 1;
+    border: 1px solid rgba(255,255,255,.1);
+    background: #111218;
+  }
+  .mobile-project-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background: #111218;
   }
   .featured-live-preview .browser-bar,
   .featured-live-preview iframe,
   .featured-live-preview .live-preview-caption { display: none; }
-  .featured-live-preview::before {
-    content: "FULL-COURT";
-    position: absolute;
-    top: 17px;
-    left: 18px;
-    color: rgba(255,255,255,.68);
-    font: 9px var(--mono);
-    letter-spacing: .18em;
-  }
-  .featured-live-preview::after {
-    content: "82–0";
-    position: absolute;
-    right: 20px;
-    bottom: -12px;
-    color: #fff;
-    font: 800 clamp(72px, 21vw, 104px) / .95 var(--sans);
-    letter-spacing: -.1em;
-  }
   .featured-info { padding: 0; }
   .project-topline { font-size: 8px; }
-  .featured-info h3 { margin: 15px 0 8px; font-size: 35px; }
-  .featured-info > p { max-width: 100%; font-size: 12px; line-height: 1.65; }
-  .project-bottom { gap: 13px; margin-top: 17px; }
+  .featured-info h3 { margin: 13px 0 7px; font-size: 34px; }
+  .featured-info > p { max-width: 100%; font-size: 12px; line-height: 1.6; }
+  .project-bottom { gap: 12px; margin-top: 15px; }
   .project-link { font-size: 10px; }
-  .project-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 27px; }
-  .project-grid .project-card:nth-child(n + 2) { display: none; }
+
+  .project-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 26px; }
+  .project-grid .project-card:nth-child(n + 3) { display: none; }
   .project-card:nth-child(even) { padding-top: 0; }
   .project-card .project-image.live-preview-frame {
-    aspect-ratio: 16 / 9;
-    background: linear-gradient(135deg, #102f48, #1a4868 72%, #16354f);
+    aspect-ratio: 1.88 / 1;
+    background: #f7f5f1;
   }
   .project-card .project-image.live-preview-frame .browser-bar,
   .project-card .project-image.live-preview-frame iframe,
   .project-card .project-image.live-preview-frame .live-preview-caption { display: none; }
-  .project-card .project-image.live-preview-frame::before {
-    content: "KCS BUSINESS PARENTS";
-    position: absolute;
-    left: 18px;
-    bottom: 18px;
-    color: #fff;
-    font: 700 clamp(17px, 5vw, 22px) var(--sans);
-    letter-spacing: -.04em;
+  .project-card .mobile-project-image {
+    background: #f7f5f1;
   }
-  .project-card .project-image.live-preview-frame::after {
-    content: "KCS";
-    position: absolute;
-    right: 17px;
-    top: 12px;
-    color: rgba(255,255,255,.25);
-    font: 800 58px / 1 var(--sans);
-    letter-spacing: -.09em;
-  }
-  .project-card-info { margin-top: 12px; }
+  .project-card-info { margin-top: 11px; }
   .project-card h3 { font-size: 18px; }
-  .project-card-desc { font-size: 11px; line-height: 1.55; }
+  .project-card-desc { margin: 6px 0 9px; font-size: 11px; line-height: 1.55; }
   .project-category { font-size: 7px; }
 
-  .about-section { padding-top: 55px; padding-bottom: 58px; gap: 19px; }
+  .about-section { padding-top: 54px; padding-bottom: 57px; gap: 18px; }
   .about-heading h2 { font-size: 36px; }
   .about-content { padding-top: 0; }
   .about-content p { font-size: 12px; line-height: 1.75; }
   .about-content .about-lead { font-size: 17px; }
   .skills-row { gap: 6px; margin: 18px 0 22px; }
   .skills-row span { padding: 6px 8px; font-size: 8px; }
-  .contact-section { padding-top: 54px; padding-bottom: 58px; gap: 22px; }
+  .contact-section { padding-top: 53px; padding-bottom: 57px; gap: 21px; }
   .contact-top h2 { font-size: clamp(45px, 12vw, 58px); }
   .contact-bottom p { font-size: 12px; }
   .site-footer { min-height: 76px; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
