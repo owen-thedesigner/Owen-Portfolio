@@ -78,6 +78,25 @@
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
 
+  // Keep live project previews on tablets/desktops, but avoid heavy embeds on phones.
+  const projectFrames = document.querySelectorAll(".live-preview-frame iframe[data-src]");
+  const projectPreviewBreakpoint = window.matchMedia("(min-width: 681px)");
+  const updateProjectPreviews = () => {
+    projectFrames.forEach((frame) => {
+      if (projectPreviewBreakpoint.matches && !frame.hasAttribute("src")) {
+        frame.src = frame.dataset.src;
+      } else if (!projectPreviewBreakpoint.matches && frame.hasAttribute("src")) {
+        frame.removeAttribute("src");
+      }
+    });
+  };
+  updateProjectPreviews();
+  if (typeof projectPreviewBreakpoint.addEventListener === "function") {
+    projectPreviewBreakpoint.addEventListener("change", updateProjectPreviews);
+  } else {
+    projectPreviewBreakpoint.addListener?.(updateProjectPreviews);
+  }
+
   const heroVideo = document.querySelector(".hero-video");
   if (heroVideo && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     heroVideo.pause();
