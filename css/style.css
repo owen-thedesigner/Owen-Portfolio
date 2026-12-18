@@ -561,3 +561,162 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
 @media (prefers-reduced-motion: reduce) {
   .hero-video { display: none; }
 }
+
+
+/* Mobile-only presentation. Tablet and desktop layouts remain unchanged. */
+@media (max-width: 680px) {
+  .site-header {
+    height: 64px;
+    margin-bottom: -64px;
+  }
+  .header-inner { gap: 12px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 42px; height: 42px; flex-basis: 42px; }
+  .brand-name { font-size: 9px; }
+  .brand-name span { font-size: 7px; }
+  .header-tools { margin: 0 0 0 auto; gap: 8px; }
+  .accent-picker { display: none; }
+  .theme-toggle { width: 28px; height: 28px; }
+  .menu-toggle { margin-left: 0; width: 28px; }
+  .main-nav { top: 63px; }
+
+  /* Keep the complete 16:9 brand video visible instead of cropping it as a background. */
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 64px 0 34px;
+    background: #111218;
+  }
+  .hero-video {
+    position: relative;
+    inset: auto;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    object-position: center;
+    background: #111218;
+  }
+  .hero-overlay { display: none; }
+  .hero-copy {
+    position: relative;
+    z-index: 2;
+    max-width: 100%;
+    padding: 16px var(--gutter) 0;
+  }
+  .hero h1 {
+    margin: 15px 0 12px;
+    font-size: clamp(48px, 12.2vw, 58px);
+    line-height: .96;
+  }
+  .hero .eyebrow { font-size: 8px; gap: 8px; }
+  .hero .eyebrow-line { width: 20px; }
+  .hero-intro { max-width: 340px; font-size: 14px; line-height: 1.6; }
+  .hero-actions { gap: 17px; margin-top: 19px; }
+  .hero-actions .button { min-height: 43px; padding: 0 14px; gap: 13px; font-size: 10px; }
+  .hero-actions .text-link { font-size: 10px; }
+  .hero-aside,
+  .scroll-cue { display: none; }
+
+  /* A quieter, single-column work section with only two featured projects. */
+  .work-section.page-shell {
+    width: 100%;
+    margin: 0;
+    padding: 42px var(--gutter) 54px;
+  }
+  .section-heading { align-items: flex-end; gap: 12px; margin-bottom: 22px; }
+  .section-heading h2 { font-size: 35px; }
+  .all-work-link { margin: 0 0 4px; font-size: 9px; white-space: nowrap; }
+  .featured-project {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding-bottom: 27px;
+  }
+  .featured-live-preview {
+    aspect-ratio: 16 / 9;
+    border: 1px solid rgba(255,255,255,.08);
+    background: radial-gradient(circle at 78% 34%, rgba(130,100,216,.28), transparent 37%), linear-gradient(135deg, #191b23, #262333 70%, #16171d);
+  }
+  .featured-live-preview .browser-bar,
+  .featured-live-preview iframe,
+  .featured-live-preview .live-preview-caption { display: none; }
+  .featured-live-preview::before {
+    content: "FULL-COURT";
+    position: absolute;
+    top: 17px;
+    left: 18px;
+    color: rgba(255,255,255,.68);
+    font: 9px var(--mono);
+    letter-spacing: .18em;
+  }
+  .featured-live-preview::after {
+    content: "82–0";
+    position: absolute;
+    right: 20px;
+    bottom: -12px;
+    color: #fff;
+    font: 800 clamp(72px, 21vw, 104px) / .95 var(--sans);
+    letter-spacing: -.1em;
+  }
+  .featured-info { padding: 0; }
+  .project-topline { font-size: 8px; }
+  .featured-info h3 { margin: 15px 0 8px; font-size: 35px; }
+  .featured-info > p { max-width: 100%; font-size: 12px; line-height: 1.65; }
+  .project-bottom { gap: 13px; margin-top: 17px; }
+  .project-link { font-size: 10px; }
+  .project-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 27px; }
+  .project-grid .project-card:nth-child(n + 2) { display: none; }
+  .project-card:nth-child(even) { padding-top: 0; }
+  .project-card .project-image.live-preview-frame {
+    aspect-ratio: 16 / 9;
+    background: linear-gradient(135deg, #102f48, #1a4868 72%, #16354f);
+  }
+  .project-card .project-image.live-preview-frame .browser-bar,
+  .project-card .project-image.live-preview-frame iframe,
+  .project-card .project-image.live-preview-frame .live-preview-caption { display: none; }
+  .project-card .project-image.live-preview-frame::before {
+    content: "KCS BUSINESS PARENTS";
+    position: absolute;
+    left: 18px;
+    bottom: 18px;
+    color: #fff;
+    font: 700 clamp(17px, 5vw, 22px) var(--sans);
+    letter-spacing: -.04em;
+  }
+  .project-card .project-image.live-preview-frame::after {
+    content: "KCS";
+    position: absolute;
+    right: 17px;
+    top: 12px;
+    color: rgba(255,255,255,.25);
+    font: 800 58px / 1 var(--sans);
+    letter-spacing: -.09em;
+  }
+  .project-card-info { margin-top: 12px; }
+  .project-card h3 { font-size: 18px; }
+  .project-card-desc { font-size: 11px; line-height: 1.55; }
+  .project-category { font-size: 7px; }
+
+  .about-section { padding-top: 55px; padding-bottom: 58px; gap: 19px; }
+  .about-heading h2 { font-size: 36px; }
+  .about-content { padding-top: 0; }
+  .about-content p { font-size: 12px; line-height: 1.75; }
+  .about-content .about-lead { font-size: 17px; }
+  .skills-row { gap: 6px; margin: 18px 0 22px; }
+  .skills-row span { padding: 6px 8px; font-size: 8px; }
+  .contact-section { padding-top: 54px; padding-bottom: 58px; gap: 22px; }
+  .contact-top h2 { font-size: clamp(45px, 12vw, 58px); }
+  .contact-bottom p { font-size: 12px; }
+  .site-footer { min-height: 76px; gap: 12px; padding-top: 14px; padding-bottom: 14px; }
+  .footer-brand .brand-mark { width: 38px; height: 38px; flex-basis: 38px; }
+  .footer-brand { font-size: 8px; }
+  .footer-credit { font-size: 7px; }
+  .back-top { font-size: 7px; }
+}
