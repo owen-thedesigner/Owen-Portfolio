@@ -601,7 +601,7 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
   .hero-video {
     position: absolute;
     inset: 0;
-    z-index: -2;
+    z-index: 0;
     display: block;
     width: 100%;
     height: 100%;
@@ -613,19 +613,20 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
     display: block;
     position: absolute;
     inset: 0;
-    z-index: -1;
-    background: linear-gradient(90deg, rgba(8,9,14,.84) 0%, rgba(8,9,14,.63) 58%, rgba(8,9,14,.22) 100%),
-                linear-gradient(0deg, rgba(8,9,14,.62) 0%, rgba(8,9,14,.12) 75%);
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(8,9,14,.46) 0%, rgba(8,9,14,.28) 58%, rgba(8,9,14,.12) 100%),
+                linear-gradient(0deg, rgba(8,9,14,.72) 0%, rgba(8,9,14,.18) 45%, rgba(8,9,14,.10) 100%);
   }
   .hero-copy {
     position: absolute;
-    top: 50%;
+    top: auto;
+    bottom: 24px;
     left: 0;
     z-index: 2;
     width: 100%;
     max-width: 100%;
     padding: 12px var(--gutter) 16px;
-    transform: translateY(-50%);
+    transform: none;
   }
   .hero .eyebrow { gap: 9px; font-size: 8px; letter-spacing: .07em; }
   .hero .eyebrow-line { width: 22px; }
