@@ -107,8 +107,40 @@
   }
 
   const heroVideo = document.querySelector(".hero-video");
+  const heroWordmarkVideo = document.querySelector(".hero-video-wordmark");
+  const heroWordmarkSource = heroWordmarkVideo?.querySelector("source[data-src]");
+  const mobileHeroQuery = window.matchMedia("(max-width: 680px)");
+  const syncWordmarkVideo = () => {
+    if (!heroVideo || !heroWordmarkVideo || heroWordmarkVideo.readyState < 1) return;
+    if (Math.abs(heroWordmarkVideo.currentTime - heroVideo.currentTime) > 0.18) {
+      try { heroWordmarkVideo.currentTime = heroVideo.currentTime; } catch { /* Wait for metadata. */ }
+    }
+    if (heroVideo.paused) heroWordmarkVideo.pause();
+    else if (heroWordmarkVideo.paused) heroWordmarkVideo.play().catch(() => {});
+  };
+  const updateWordmarkVideo = () => {
+    if (!heroWordmarkVideo || !heroWordmarkSource) return;
+    if (mobileHeroQuery.matches) {
+      if (!heroWordmarkSource.getAttribute("src")) {
+        heroWordmarkSource.src = heroWordmarkSource.dataset.src;
+        heroWordmarkVideo.load();
+      }
+      syncWordmarkVideo();
+      heroWordmarkVideo.play().catch(() => {});
+    } else {
+      heroWordmarkVideo.pause();
+      heroWordmarkSource.removeAttribute("src");
+      heroWordmarkVideo.load();
+    }
+  };
+  updateWordmarkVideo();
+  if (typeof mobileHeroQuery.addEventListener === "function") mobileHeroQuery.addEventListener("change", updateWordmarkVideo);
+  else mobileHeroQuery.addListener?.(updateWordmarkVideo);
+  heroVideo?.addEventListener("timeupdate", syncWordmarkVideo);
+  heroWordmarkVideo?.addEventListener("loadedmetadata", syncWordmarkVideo);
   if (heroVideo && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     heroVideo.pause();
+    heroWordmarkVideo?.pause();
   }
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") closeMenu();
