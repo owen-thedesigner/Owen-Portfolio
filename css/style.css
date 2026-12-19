@@ -721,3 +721,80 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
   .footer-credit { font-size: 7px; }
   .back-top { font-size: 7px; }
 }
+
+
+/* Mobile hero composition: tall moving video with the full wordmark kept in frame. */
+.hero-video-wordmark { display: none; }
+@media (max-width: 680px) {
+  body,
+  body[data-accent] { --accent: #8264d8; }
+
+  .hero {
+    height: clamp(600px, 88vh, 820px);
+    height: clamp(600px, 88svh, 820px);
+    min-height: 600px;
+    overflow: hidden;
+    background: #101018;
+  }
+
+  /* The moving crop fills the full hero; a second synced layer preserves the wide wordmark. */
+  .hero-video {
+    z-index: 0;
+    object-fit: cover;
+    object-position: center 50%;
+    filter: blur(10px) brightness(.56) saturate(.9);
+    transform: scale(1.12);
+  }
+
+  .hero-overlay {
+    z-index: 1;
+    background:
+      linear-gradient(90deg, rgba(8,9,14,.30) 0%, rgba(8,9,14,.16) 55%, rgba(8,9,14,.24) 100%),
+      linear-gradient(0deg, rgba(8,9,14,.76) 0%, rgba(8,9,14,.10) 62%);
+  }
+
+  .hero-video-wordmark {
+    display: block;
+    position: absolute;
+    z-index: 2;
+    top: clamp(78px, 13svh, 112px);
+    left: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    object-position: center;
+    background: transparent;
+  }
+
+  .hero-copy {
+    top: auto;
+    bottom: 32px;
+    left: 0;
+    z-index: 3;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px var(--gutter) 16px;
+    transform: none;
+  }
+
+  .hero .eyebrow { font-size: 8px; gap: 9px; }
+  .hero .eyebrow-line { width: 22px; }
+  .hero h1 {
+    margin: 11px 0 10px;
+    font-size: clamp(46px, 12.5vw, 58px);
+    line-height: .94;
+    letter-spacing: -.08em;
+  }
+  .hero-intro {
+    max-width: 320px;
+    font-size: clamp(13px, 3.7vw, 15px);
+    line-height: 1.45;
+    color: rgba(255,255,255,.9);
+  }
+  .hero-actions { gap: 19px; margin-top: 18px; }
+  .hero-actions .button { min-height: 46px; padding: 0 16px; gap: 12px; font-size: 10px; }
+  .hero-actions .button span { font-size: 16px; }
+  .hero-actions .text-link { gap: 9px; font-size: 10px; }
+  .hero-actions .text-link span { font-size: 15px; }
+}
