@@ -596,7 +596,7 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background: #111218;
+    background: #111218 url("../images/hero-video-poster.svg") center / cover no-repeat;
   }
   .hero-video {
     position: absolute;
@@ -605,9 +605,9 @@ body[data-theme="dark"] .dayout-tile { background: #243d34; color: #f2f3f0; }
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: 28% center;
-    background: #111218;
+    object-fit: contain;
+    object-position: center 32%;
+    background: transparent;
   }
   .hero-overlay {
     display: block;
